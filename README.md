@@ -10,7 +10,7 @@ Lightweight open-source Python utilities for edge telemetry, MQTT JSON publishin
 ## Quick Start
 
 ```bash
-git clone [https://github.com/ZWILLFIXIT/embedded-telemetry-toolkit.git](https://github.com/ZWILLFIXIT/embedded-telemetry-toolkit.git)
+git clone https://github.com/ZWILLFIXIT/embedded-telemetry-toolkit.git
 cd embedded-telemetry-toolkit
 python3 -m venv .venv
 source .venv/bin/activate
